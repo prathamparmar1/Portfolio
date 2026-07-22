@@ -14,6 +14,7 @@
         content="Backend Developer & AI/ML Enthusiast building scalable systems and intelligent applications." />
     <meta property="og:type" content="website" />
     <title>Pratham Parmar | Software Engineer</title>
+    <link rel="icon" type="image/x-icon/png" href="favicon.png" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1210,6 +1211,7 @@
 
         .project-links {
             display: flex;
+            margin-top: 15px;
             gap: 8px;
         }
 
@@ -1236,7 +1238,7 @@
         .project-priority {
             position: absolute;
             top: 16px;
-            right: 60px;
+            right: 25px;
             padding: 3px 10px;
             border-radius: 50px;
             font-family: var(--font-mono);
@@ -1725,7 +1727,7 @@
                         <a href="#contact" class="btn btn-outline">
                             <i class="fas fa-envelope"></i> Get In Touch
                         </a>
-                        <a href="https://drive.google.com/file/d/1eFGPYfIXqgA3dfkyuOr1pW2G462RquC5/view?usp=drive_link" download class="btn btn-outline">
+                        <a href="https://drive.google.com/file/d/13Trj9lM9jLb7qmtOu85cg92XoSGHsbQo/view?usp=drive_link" download class="btn btn-outline">
                             <i class="fas fa-download"></i> Resume
                         </a>
                     </div>
@@ -1735,7 +1737,7 @@
                             <div class="hero-stat-label">Internships</div>
                         </div>
                         <div>
-                            <div class="hero-stat-value">7+</div>
+                            <div class="hero-stat-value">8+</div>
                             <div class="hero-stat-label">Projects Built</div>
                         </div>
                         <div>
@@ -2086,8 +2088,70 @@
 
             <div class="projects-grid" id="projectsGrid">
 
-                <!-- PROJECT 1: RAG Assistant (Priority 1) -->
+                <!-- PROJECT 0: HireMind AI (Top Featured) -->
                 <div class="card project-card reveal">
+                    <span class="project-priority">AI · Recruiting</span>
+                    <div class="project-top">
+                        <div class="project-icon">🧠</div>
+                        <div class="project-links">
+                            <a href="https://github.com/prathamparmar1/HireMind"
+                                target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://hire-mind-xi.vercel.app/" target="_blank"
+                                class="project-link" title="Live Demo"><i class="fas fa-rocket"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-name">HireMind AI</div>
+                    </div>
+                    <p class="project-desc">AI-powered recruiting intelligence system. Upload resumes and a job description — HireMind extracts candidate profiles, scores applicants against the role, identifies skill gaps, and surfaces the strongest matches automatically.</p>
+                    <div class="project-features">
+                        <div class="project-feature"><i class="fas fa-check-circle"></i>Per-candidate DB commits with independent retry — one failure never loses other progress</div>
+                        <div class="project-feature"><i class="fas fa-check-circle"></i>Gemini 2.5 Flash extraction + matching agents with controlled backoff for free-tier resilience</div>
+                    </div>
+                    <div class="project-stack">
+                        <span class="stack-tag">FastAPI</span>
+                        <span class="stack-tag">Gemini 2.5 Flash</span>
+                        <span class="stack-tag">PostgreSQL</span>
+                        <span class="stack-tag">React</span>
+                        <span class="stack-tag">NeonDB</span>
+                        <span class="stack-tag">SQLAlchemy</span>
+                    </div>
+                </div>
+
+                <!-- PROJECT 1: UpScaleU (Priority 1) -->
+                 <div class="card project-card reveal">
+                    <span class="project-priority">Full-Stack</span>
+                    <div class="project-top">
+                        <div class="project-icon">🚀</div>
+                        <div class="project-links">
+                            <a href="https://github.com/prathamparmar1/UpScaleU-Backend/tree/main/upscaleu_backend"
+                                target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://upscaleu.vercel.app/" target="_blank"
+                                class="project-link" title="GitHub"><i class="fas fa-rocket"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-name">UpScaleU</div>
+                    </div>
+                    <p class="project-desc">AI-powered career mentor platform that delivers personalized career
+                        recommendations, skill gap analysis, and learning roadmap generation using Gemini AI.</p>
+                    <div class="project-features">
+                        <div class="project-feature"><i class="fas fa-check-circle"></i>AI-driven career recommendations
+                            & skill gap analysis</div>
+                        <div class="project-feature"><i class="fas fa-check-circle"></i>Dynamic learning roadmap
+                            generation</div>
+                        <div class="project-feature"><i class="fas fa-check-circle"></i>Full-stack: Django REST +
+                            Next.js frontend</div>
+                    </div>
+                    <div class="project-stack">
+                        <span class="stack-tag">Django REST</span><span class="stack-tag">Next.js</span><span
+                            class="stack-tag">PostgreSQL</span><span class="stack-tag">Gemini</span>
+                    </div>
+                </div>
+                
+
+                <!-- PROJECT 2: RAG Assistant (Priority 2) -->
+                 <div class="card project-card reveal">
                     <span class="project-priority">Featured</span>
                     <div class="project-top">
                         <div class="project-icon">🤖</div>
@@ -2117,67 +2181,36 @@
                     </div>
                 </div>
 
-                <!-- PROJECT 2: UpScaleU (Priority 2) -->
-                <div class="card project-card reveal">
-                    <span class="project-priority">Full-Stack</span>
-                    <div class="project-top">
-                        <div class="project-icon">🚀</div>
-                        <div class="project-links">
-                            <a href="https://github.com/prathamparmar1/UpScaleU-Backend/tree/main/upscaleu_backend"
-                                target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="https://upscaleu.vercel.app/" target="_blank"
-                                class="project-link" title="GitHub"><i class="fas fa-rocket"></i></a>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-name">UpScaleU</div>
-                    </div>
-                    <p class="project-desc">AI-powered career mentor platform that delivers personalized career
-                        recommendations, skill gap analysis, and learning roadmap generation using Gemini AI.</p>
-                    <div class="project-features">
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>AI-driven career recommendations
-                            & skill gap analysis</div>
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>Dynamic learning roadmap
-                            generation</div>
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>Full-stack: Django REST +
-                            Next.js frontend</div>
-                    </div>
-                    <div class="project-stack">
-                        <span class="stack-tag">Django REST</span><span class="stack-tag">Next.js</span><span
-                            class="stack-tag">PostgreSQL</span><span class="stack-tag">Gemini</span>
-                    </div>
-                </div>
-
-                <!-- PROJECT 3: AI Customer Support -->
-                <div class="card project-card reveal">
-                    <div class="project-top">
-                        <div class="project-icon">🎧</div>
-                        <div class="project-links">
-                            <a href="https://github.com/prathamparmar1/AI-Customer-Support-Automation-Agent"
-                                target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-name">AI Customer Support Agent</div>
-                    </div>
-                    <p class="project-desc">Automated customer support system using RAG to provide accurate,
-                        context-aware responses and streamline support workflows via a real-time API.</p>
-                    <div class="project-features">
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>Semantic search with FAISS for
-                            rapid retrieval</div>
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>Hybrid Ollama (embeddings) +
-                            Gemini (generation)</div>
-                        <div class="project-feature"><i class="fas fa-check-circle"></i>Performance logging &
-                            experimentation framework</div>
-                    </div>
-                    <div class="project-stack">
-                        <span class="stack-tag">FastAPI</span><span class="stack-tag">Gemini</span><span
-                            class="stack-tag">Ollama</span><span class="stack-tag">FAISS</span>
-                    </div>
-                </div>
-
                 <!-- HIDDEN PROJECTS -->
                 <div class="hidden-projects" id="hiddenProjects">
+
+                    <!-- PROJECT 3: AI Customer Support -->
+                    <div class="card project-card reveal">
+                        <div class="project-top">
+                            <div class="project-icon">🎧</div>
+                            <div class="project-links">
+                                <a href="https://github.com/prathamparmar1/AI-Customer-Support-Automation-Agent"
+                                    target="_blank" class="project-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="project-name">AI Customer Support Agent</div>
+                        </div>
+                        <p class="project-desc">Automated customer support system using RAG to provide accurate,
+                            context-aware responses and streamline support workflows via a real-time API.</p>
+                        <div class="project-features">
+                            <div class="project-feature"><i class="fas fa-check-circle"></i>Semantic search with FAISS for
+                                rapid retrieval</div>
+                            <div class="project-feature"><i class="fas fa-check-circle"></i>Hybrid Ollama (embeddings) +
+                                Gemini (generation)</div>
+                            <div class="project-feature"><i class="fas fa-check-circle"></i>Performance logging &
+                                experimentation framework</div>
+                        </div>
+                        <div class="project-stack">
+                            <span class="stack-tag">FastAPI</span><span class="stack-tag">Gemini</span><span
+                                class="stack-tag">Ollama</span><span class="stack-tag">FAISS</span>
+                        </div>
+                    </div>
 
                     <!-- California House Price -->
                     <div class="card project-card reveal">
